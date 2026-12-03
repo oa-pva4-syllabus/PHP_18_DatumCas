@@ -37,3 +37,9 @@ Formátování relativního času: Vytvořte kód, který přijme časový údaj
 
 ### 7 Formátování
 Časy v různých formátech: Vytvořte funkci, který načte datum a čas ze vstupu ve formátu `Y-m-d H:i:s` a vypíše je v několika různých formátech, například `15. ledna 2022, 09:30 AM`.
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
